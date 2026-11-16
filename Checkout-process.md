@@ -1,0 +1,1 @@
+[Requirments document-Checkout Module-14.5.2026-77ba7f11-fcf2-4119-b2b8-b86b5c9235e1.docx](https://github.com/user-attachments/files/34914863/Requirments.document-Checkout.Module-14.5.2026-77ba7f11-fcf2-4119-b2b8-b86b5c9235e1.docx)
